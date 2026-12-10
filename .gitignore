@@ -1,0 +1,21 @@
+
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.idea/
+config.bat
